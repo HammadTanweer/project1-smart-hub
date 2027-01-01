@@ -1,5 +1,8 @@
 # Project 1: Stationary Multi-Sensor Smart Hub
-
+## Demo
+| Normal Monitoring (`STATE_MONITOR`) | Flame Alert (`STATE_ALARM`) |
+| :---: | :---: |
+| ![Monitor Mode](monitor_mode.jpg) | ![Flame Alert](flame_alert.jpg) |
 A stationary environmental monitoring and proximity alarm hub built on the **Arduino UNO R4 Minima** (Renesas RA4M1). Features non-blocking `millis()` scheduling, a finite state machine (`MONITOR` / `ALARM`), live 16×2 I2C LCD output, visual/audio alerts, and an interactive UART serial CLI.
 
 ## Hardware Components
