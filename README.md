@@ -1,4 +1,4 @@
-# Project 2: Stationary Multi-Sensor Smart Hub
+# Project 1: Stationary Multi-Sensor Smart Hub
 
 A stationary environmental monitoring and proximity alarm hub built on the **Arduino UNO R4 Minima** (Renesas RA4M1). Features non-blocking `millis()` scheduling, a finite state machine (`MONITOR` / `ALARM`), live 16×2 I2C LCD output, visual/audio alerts, and an interactive UART serial CLI.
 
@@ -27,4 +27,4 @@ A stationary environmental monitoring and proximity alarm hub built on the **Ard
 - `LIMIT <5-100>` — Updates the proximity alarm threshold in cm (e.g., `LIMIT 25`).
 
 ## Firmware
-Located at `project2_smart_hub/project2_smart_hub.ino`. Requires the **LiquidCrystal I2C** and **DHT sensor library** (by Adafruit).
+Located at `project2_smart_hub/project2_smart_hub.ino` (initial sketch naming). Requires the **LiquidCrystal I2C** and **DHT sensor library** (by Adafruit).
